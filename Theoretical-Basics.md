@@ -7,3 +7,7 @@ Fluid motion in combustors is governed by low speed compressible and in-viscid n
 ```math
 \rho\frac{Du}{dt} + \nabla p
 ```
+Now considering the linearised versions of these equations, we have 
+```math
+
+```
