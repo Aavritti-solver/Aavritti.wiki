@@ -84,8 +84,9 @@ This step should generate the solution files in `scipy.sparse` matrix format. In
 ```shell
    conda activate fenicsproject
    python3 TestCase.py True
-``
+```
 ## Acknowledgements
 
 This project development was directly inspired from a similar project under the guidance of Professor Wolfgang Polifke at TU Munich's Thermo-Fluid Dynamics group. The dynX package, from which Aavritti is derived from, was developed by Philipp Brokof (MSc.) and Gregoire Varillon (PhD), who supervised the author's internship at TUM.
+
 - [Thermofluid Dynamics Group, TUM](https://www.epc.ed.tum.de/en/tfd/home/)
