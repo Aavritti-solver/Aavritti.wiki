@@ -27,27 +27,7 @@
 2. **Gmsh**: A tool for naming domains, boundaries, and meshing. [Gmsh](https://gmsh.info/)
 3. **FreeCAD**: CAD software for creating geometries. [FreeCAD](https://www.freecad.org/)
 
-## Extra Notes
 
-### Mesh Generation
-
-FEniCS can read `.xml` files. Follow these steps to process the geometry:
-
-1. Create a geometry using FreeCAD (or Gmsh) and save it in `.brep` (boundary representation) format.
-2. Import the `geometry.brep` file into Gmsh, name the important physical domains and boundaries, and save it as a `geometry.gmsh` file.
-3. Using Gmsh's coding interface (C++ based), specify the meshing parameters and specifications. Mesh the geometry and export the mesh as a `geometry.msh` file.
-   - **Note**: The version of FEniCS used supports only msh 2-ASCII format, not the default latest msh 4-ASCII format.
-   - **Note**: Note down the numbering of physical regions in the `.msh` file.
-4. Convert your `.msh` file to `.xml` file using the `dolfin-convert` command in your FEniCS environment. This can be done using your Linux Ubuntu terminal. An example is shown below:
-   ```bash
-   conda activate fenicsproject
-   dolfin-convert geometry.msh geometry.xml
-5. The above step should generate the following three .xml files. Make sure they are generated, otherwise there might be errors in the above steps:
-        - geometry.xml: the base file
-        - geometry_physical_region.xml: contains your naming of physical regions like domain and boundary or surface or line etc.
-        - geometry_facet_region.xml: contains topological boundary details.
-
-### Conda Environment Setup
 ## Acknowledgements
 
 This project was developed under the guidance of Professor Wolfgang Polifke at TU Munich's Thermo-Fluid Dynamics group. The dynX module, from which Aavritti is derived, was developed by Philipp Brokof (MSc.) and Gregoire Varillon (PhD), who supervised the author's internship at TUM.
