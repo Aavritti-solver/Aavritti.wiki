@@ -1,6 +1,6 @@
 # Aavritti
 
-**Aavritti** is a FEniCS-based Helmholtz solver developed at IIT Bombay. This package was created by **Vighnesh JR**, a 2021 graduate in Aerospace Engineering, inspired by his **DAAD WISE** internship with the Thermo-Fluid Dynamics group at TU Munich. Aavritti is derived from the `Helmholtz` package (made by the author during his internship) of the dynX module developed by the group. It is designed to solve:
+**Aavritti** is a FEniCS-based Helmholtz solver developed at IIT Bombay. This package was created by **Vighnesh JR**, a 2025 graduate in Aerospace Engineering, inspired by his **DAAD WISE** internship with the Thermo-Fluid Dynamics group at TU Munich. Aavritti is derived from the `Helmholtz` package (made by the author during his internship) of the dynX module developed by the group. It is designed to solve:
 
 - Acoustic modes using the Helmholtz equation.
 - Acoustic response towards flame (Linearised, planned for future implementation).
